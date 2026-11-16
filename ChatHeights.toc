@@ -1,0 +1,10 @@
+## Interface: 16001
+## Title: Chat Heights
+## Notes: Switches the main chat between a short and a tall height, growing upward. Button on EllesmereUI's chat sidebar, a keybind, or /chatheights
+## Version: 1.0
+## IconTexture: Interface\AddOns\ChatHeights\icon.tga
+## Category: |cffffb347Homebrew|r
+## OptionalDeps: EllesmereUI, EllesmereUIChat
+## SavedVariables: ChatHeightsDB
+
+ChatHeights.lua

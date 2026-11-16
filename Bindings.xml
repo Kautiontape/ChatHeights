@@ -1,0 +1,4 @@
+<!-- Keybindings > ChatHeights. The name is set in ChatHeights.lua. -->
+<Bindings>
+	<Binding name="CHATHEIGHTS_TOGGLE" category="ChatHeights">ChatHeights_Toggle()</Binding>
+</Bindings>
